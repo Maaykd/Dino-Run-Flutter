@@ -1,0 +1,29 @@
+name: dino_run
+description: Dino Run game with Flame
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# --- AQUI ESTÁ A CORREÇÃO ---
+# A chave 'flutter:' deve vir antes, e 'assets:' deve ter 2 espaços de recuo
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/dino.png
+    - assets/images/dino-run-0.png
+    - assets/images/dino-lose.png
+    - assets/images/cactus.png
+    - assets/images/ground.png
